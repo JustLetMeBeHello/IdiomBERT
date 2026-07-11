@@ -1,0 +1,22 @@
+{
+  "method": "one-sample seed-level bootstrap (GPT has no seed variance), n=20000 draws, 90% CI",
+  "system_e_seeds": [
+    42,
+    123,
+    7
+  ],
+  "system_e_values": [
+    0.7745,
+    0.7777,
+    0.79
+  ],
+  "gpt_value_fixed": 0.7826,
+  "diff": -0.0019,
+  "ci90": [
+    -0.007,
+    0.0033
+  ],
+  "margin": 0.02,
+  "tost_equivalent": true,
+  "significant": false
+}

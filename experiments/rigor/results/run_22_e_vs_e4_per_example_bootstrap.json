@@ -1,0 +1,153 @@
+{
+  "seeds": [
+    42,
+    123,
+    7
+  ],
+  "n_boot": 20000,
+  "tost_margin": 0.02,
+  "pooled": {
+    "Spanish": {
+      "n": 762,
+      "point": -0.0529,
+      "ci95": [
+        -0.0813,
+        -0.0246
+      ],
+      "ci90": [
+        -0.0765,
+        -0.0292
+      ],
+      "sig_diff": true,
+      "tost_equivalent": false
+    },
+    "Indonesian": {
+      "n": 975,
+      "point": 0.0185,
+      "ci95": [
+        -0.0027,
+        0.0402
+      ],
+      "ci90": [
+        0.0008,
+        0.0366
+      ],
+      "sig_diff": false,
+      "tost_equivalent": false
+    },
+    "English": {
+      "n": 750,
+      "point": 0.0397,
+      "ci95": [
+        0.0137,
+        0.0659
+      ],
+      "ci90": [
+        0.0177,
+        0.0617
+      ],
+      "sig_diff": true,
+      "tost_equivalent": false
+    },
+    "Hindi": {
+      "n": 186,
+      "point": 0.0213,
+      "ci95": [
+        -0.045,
+        0.0885
+      ],
+      "ci90": [
+        -0.0345,
+        0.0774
+      ],
+      "sig_diff": false,
+      "tost_equivalent": false
+    },
+    "Telugu": {
+      "n": 186,
+      "point": 0.0113,
+      "ci95": [
+        -0.0254,
+        0.0485
+      ],
+      "ci90": [
+        -0.0199,
+        0.0429
+      ],
+      "sig_diff": false,
+      "tost_equivalent": false
+    }
+  },
+  "ensemble": {
+    "Spanish": {
+      "n": 254,
+      "point": -0.066,
+      "ci95": [
+        -0.1129,
+        -0.0195
+      ],
+      "ci90": [
+        -0.1058,
+        -0.0273
+      ],
+      "sig_diff": true,
+      "tost_equivalent": false
+    },
+    "Indonesian": {
+      "n": 325,
+      "point": 0.0222,
+      "ci95": [
+        -0.0123,
+        0.057
+      ],
+      "ci90": [
+        -0.0063,
+        0.0515
+      ],
+      "sig_diff": false,
+      "tost_equivalent": false
+    },
+    "English": {
+      "n": 250,
+      "point": 0.0327,
+      "ci95": [
+        -0.0114,
+        0.0766
+      ],
+      "ci90": [
+        -0.0038,
+        0.0697
+      ],
+      "sig_diff": false,
+      "tost_equivalent": false
+    },
+    "Hindi": {
+      "n": 62,
+      "point": 0.0039,
+      "ci95": [
+        -0.1063,
+        0.1143
+      ],
+      "ci90": [
+        -0.0867,
+        0.0961
+      ],
+      "sig_diff": false,
+      "tost_equivalent": false
+    },
+    "Telugu": {
+      "n": 62,
+      "point": 0.0005,
+      "ci95": [
+        -0.0634,
+        0.0649
+      ],
+      "ci90": [
+        -0.05,
+        0.0503
+      ],
+      "sig_diff": false,
+      "tost_equivalent": false
+    }
+  }
+}

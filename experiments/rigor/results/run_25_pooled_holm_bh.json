@@ -1,0 +1,105 @@
+{
+  "alpha": 0.05,
+  "family_size": 7,
+  "n_sig": 3,
+  "rows": [
+    {
+      "lang": "Indonesian",
+      "n": 325,
+      "diff": 0.1192,
+      "ci": [
+        0.0588,
+        0.1817
+      ],
+      "p_raw": 9.999000099990002e-05,
+      "p_reported": 0.0,
+      "src": "run_14b_5lang_holm_bh.json",
+      "thresh": 0.0071428571428571435,
+      "sig": true
+    },
+    {
+      "lang": "French",
+      "n": 800,
+      "diff": 0.1124,
+      "ci": [
+        0.0736,
+        0.1516
+      ],
+      "p_raw": 9.999000099990002e-05,
+      "p_reported": 0.0,
+      "src": "run_14b_frde_holm_bh.json",
+      "thresh": 0.008333333333333333,
+      "sig": true
+    },
+    {
+      "lang": "German",
+      "n": 800,
+      "diff": 0.0916,
+      "ci": [
+        0.0502,
+        0.1336
+      ],
+      "p_raw": 9.999000099990002e-05,
+      "p_reported": 0.0,
+      "src": "run_14b_frde_holm_bh.json",
+      "thresh": 0.01,
+      "sig": true
+    },
+    {
+      "lang": "Spanish",
+      "n": 254,
+      "diff": -0.0461,
+      "ci": [
+        -0.1202,
+        0.026
+      ],
+      "p_raw": 0.2162,
+      "p_reported": 0.2162,
+      "src": "run_14b_5lang_holm_bh.json",
+      "thresh": 0.0125,
+      "sig": false
+    },
+    {
+      "lang": "Hindi",
+      "n": 62,
+      "diff": 0.1009,
+      "ci": [
+        -0.0683,
+        0.2695
+      ],
+      "p_raw": 0.2502,
+      "p_reported": 0.2502,
+      "src": "run_14b_5lang_holm_bh.json",
+      "thresh": 0.016666666666666666,
+      "sig": false
+    },
+    {
+      "lang": "Telugu",
+      "n": 62,
+      "diff": 0.075,
+      "ci": [
+        -0.0623,
+        0.2186
+      ],
+      "p_raw": 0.2836,
+      "p_reported": 0.2836,
+      "src": "run_14b_5lang_holm_bh.json",
+      "thresh": 0.025,
+      "sig": false
+    },
+    {
+      "lang": "English",
+      "n": 253,
+      "diff": 0.0043,
+      "ci": [
+        -0.0553,
+        0.0623
+      ],
+      "p_raw": 0.8888,
+      "p_reported": 0.8888,
+      "src": "run_14b_5lang_holm_bh.json",
+      "thresh": 0.05,
+      "sig": false
+    }
+  ]
+}

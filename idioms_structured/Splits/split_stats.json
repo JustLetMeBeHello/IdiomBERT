@@ -1,0 +1,107 @@
+{
+  "English": {
+    "sampled_total": 2533,
+    "unique_idioms": {
+      "train": 1752,
+      "dev": 209,
+      "test": 207
+    },
+    "train": {
+      "total": 2030,
+      "idiomatic": 1014,
+      "literal": 1016
+    },
+    "dev": {
+      "total": 252,
+      "idiomatic": 125,
+      "literal": 127
+    },
+    "test": {
+      "total": 251,
+      "idiomatic": 125,
+      "literal": 126
+    }
+  },
+  "Spanish": {
+    "sampled_total": 2542,
+    "unique_idioms": {
+      "train": 1366,
+      "dev": 165,
+      "test": 170
+    },
+    "train": {
+      "total": 2034,
+      "idiomatic": 1017,
+      "literal": 1017
+    },
+    "dev": {
+      "total": 254,
+      "idiomatic": 127,
+      "literal": 127
+    },
+    "test": {
+      "total": 254,
+      "idiomatic": 127,
+      "literal": 127
+    }
+  },
+  "Hindi": {
+    "sampled_total": 632,
+    "unique_idioms": {
+      "train": 144,
+      "dev": 18,
+      "test": 18
+    },
+    "train": {
+      "total": 508,
+      "idiomatic": 254,
+      "literal": 254
+    },
+    "dev": {
+      "total": 62,
+      "idiomatic": 31,
+      "literal": 31
+    },
+    "test": {
+      "total": 62,
+      "idiomatic": 31,
+      "literal": 31
+    }
+  },
+  "Telugu": {
+    "sampled_total": 629,
+    "unique_idioms": {
+      "train": 82,
+      "dev": 10,
+      "test": 11
+    },
+    "train": {
+      "total": 506,
+      "idiomatic": 252,
+      "literal": 254
+    },
+    "dev": {
+      "total": 61,
+      "idiomatic": 30,
+      "literal": 31
+    },
+    "test": {
+      "total": 62,
+      "idiomatic": 31,
+      "literal": 31
+    }
+  },
+  "Indonesian": {
+    "sampled_total": 325,
+    "unique_idioms": {
+      "train": 0,
+      "dev": 0,
+      "test": 46
+    },
+    "test": {
+      "total": 325,
+      "idiomatic": 155,
+      "literal": 170
+    }
+  }
+}

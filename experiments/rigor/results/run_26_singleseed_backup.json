@@ -1,0 +1,88 @@
+{
+  "alpha": 0.05,
+  "n_grid": [
+    62,
+    125,
+    250,
+    500,
+    800
+  ],
+  "mbert": [
+    "/Users/shishirmaddineni/Desktop/Idiomator_Research/IdiomBERT/experiments/models/en_es_hi_te/joint_mbert/test_predictions_shared_frde.jsonl"
+  ],
+  "gpt": "/Users/shishirmaddineni/Desktop/Idiomator_Research/IdiomBERT/experiments/models/gpt_single_stage_fr_de/test_predictions.jsonl",
+  "n_outer": 1000,
+  "n_inner": 10000,
+  "results": {
+    "French": {
+      "N": 800,
+      "curve": [
+        {
+          "n": 62,
+          "sig_rate": 0.353,
+          "mean_diff": 0.1122,
+          "note": "1000 subsamples"
+        },
+        {
+          "n": 125,
+          "sig_rate": 0.672,
+          "mean_diff": 0.1172,
+          "note": "1000 subsamples"
+        },
+        {
+          "n": 250,
+          "sig_rate": 0.938,
+          "mean_diff": 0.1144,
+          "note": "1000 subsamples"
+        },
+        {
+          "n": 500,
+          "sig_rate": 1.0,
+          "mean_diff": 0.1147,
+          "note": "1000 subsamples"
+        },
+        {
+          "n": 800,
+          "sig_rate": 1.0,
+          "mean_diff": 0.1149,
+          "note": "full set (single sample)"
+        }
+      ]
+    },
+    "German": {
+      "N": 800,
+      "curve": [
+        {
+          "n": 62,
+          "sig_rate": 0.176,
+          "mean_diff": 0.0852,
+          "note": "1000 subsamples"
+        },
+        {
+          "n": 125,
+          "sig_rate": 0.296,
+          "mean_diff": 0.0804,
+          "note": "1000 subsamples"
+        },
+        {
+          "n": 250,
+          "sig_rate": 0.558,
+          "mean_diff": 0.0824,
+          "note": "1000 subsamples"
+        },
+        {
+          "n": 500,
+          "sig_rate": 0.954,
+          "mean_diff": 0.0821,
+          "note": "1000 subsamples"
+        },
+        {
+          "n": 800,
+          "sig_rate": 1.0,
+          "mean_diff": 0.0816,
+          "note": "full set (single sample)"
+        }
+      ]
+    }
+  }
+}

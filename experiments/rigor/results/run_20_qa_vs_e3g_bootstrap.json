@@ -1,0 +1,97 @@
+{
+  "method": "seed-level bootstrap, n=20000 draws, 95% percentile CI",
+  "metric": "System A: span_standalone.exact; E3/G: span_all.exact",
+  "seeds": [
+    42,
+    123,
+    7
+  ],
+  "note": "Corrects key_numbers.md bug: System A Overall exact was listed as 0.7060 (=English value, copy-paste error); true 3-seed overall is 0.6568.",
+  "per_language": {
+    "English": {
+      "a_3seed_mean": 0.706,
+      "e3_3seed_mean": 0.584,
+      "g_3seed_mean": 0.6061,
+      "diff_a_minus_e3": 0.122,
+      "ci95_vs_e3": [
+        0.0955,
+        0.154
+      ],
+      "significant_vs_e3": true,
+      "diff_a_minus_g": 0.0999,
+      "ci95_vs_g": [
+        0.0775,
+        0.1223
+      ],
+      "significant_vs_g": true
+    },
+    "Spanish": {
+      "a_3seed_mean": 0.7586,
+      "e3_3seed_mean": 0.6772,
+      "g_3seed_mean": 0.6903,
+      "diff_a_minus_e3": 0.0814,
+      "ci95_vs_e3": [
+        0.0473,
+        0.122
+      ],
+      "significant_vs_e3": true,
+      "diff_a_minus_g": 0.0683,
+      "ci95_vs_g": [
+        0.0499,
+        0.084
+      ],
+      "significant_vs_g": true
+    },
+    "Hindi": {
+      "a_3seed_mean": 0.6344,
+      "e3_3seed_mean": 0.5054,
+      "g_3seed_mean": 0.5,
+      "diff_a_minus_e3": 0.1291,
+      "ci95_vs_e3": [
+        0.043,
+        0.2097
+      ],
+      "significant_vs_e3": true,
+      "diff_a_minus_g": 0.1344,
+      "ci95_vs_g": [
+        0.0484,
+        0.2097
+      ],
+      "significant_vs_g": true
+    },
+    "Telugu": {
+      "a_3seed_mean": 0.8495,
+      "e3_3seed_mean": 0.8065,
+      "g_3seed_mean": 0.7903,
+      "diff_a_minus_e3": 0.043,
+      "ci95_vs_e3": [
+        -0.0054,
+        0.0967
+      ],
+      "significant_vs_e3": false,
+      "diff_a_minus_g": 0.0591,
+      "ci95_vs_g": [
+        0.0108,
+        0.1129
+      ],
+      "significant_vs_g": true
+    },
+    "Overall": {
+      "a_3seed_mean": 0.6568,
+      "e3_3seed_mean": 0.574,
+      "g_3seed_mean": 0.591,
+      "diff_a_minus_e3": 0.0828,
+      "ci95_vs_e3": [
+        0.0635,
+        0.1049
+      ],
+      "significant_vs_e3": true,
+      "diff_a_minus_g": 0.0658,
+      "ci95_vs_g": [
+        0.0566,
+        0.0775
+      ],
+      "significant_vs_g": true
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "method": "seed-level bootstrap, n=20000 draws, 95% percentile CI",
+  "e4_seeds": [
+    42,
+    123,
+    7,
+    1,
+    99
+  ],
+  "d_e_seeds": [
+    42,
+    123,
+    7
+  ],
+  "note": "E4 is 5-seed, D/E remain 3-seed — seed-count mismatch, not apples-to-apples.",
+  "per_language": {
+    "English": {
+      "e4_5seed_mean": 0.7422,
+      "d_3seed_mean": 0.7881,
+      "e_3seed_mean": 0.7807,
+      "diff_vs_d": -0.0458,
+      "ci95_vs_d": [
+        -0.0687,
+        -0.0165
+      ],
+      "significant_vs_d": true,
+      "diff_vs_e": -0.0385,
+      "ci95_vs_e": [
+        -0.0489,
+        -0.0285
+      ],
+      "significant_vs_e": true
+    },
+    "Spanish": {
+      "e4_5seed_mean": 0.7746,
+      "d_3seed_mean": 0.7364,
+      "e_3seed_mean": 0.7242,
+      "diff_vs_d": 0.0381,
+      "ci95_vs_d": [
+        0.0261,
+        0.0485
+      ],
+      "significant_vs_d": true,
+      "diff_vs_e": 0.0504,
+      "ci95_vs_e": [
+        0.0237,
+        0.0723
+      ],
+      "significant_vs_e": true
+    },
+    "Hindi": {
+      "e4_5seed_mean": 0.6369,
+      "d_3seed_mean": 0.6778,
+      "e_3seed_mean": 0.6634,
+      "diff_vs_d": -0.0409,
+      "ci95_vs_d": [
+        -0.0754,
+        -0.0089
+      ],
+      "significant_vs_d": true,
+      "diff_vs_e": -0.0265,
+      "ci95_vs_e": [
+        -0.0653,
+        0.0111
+      ],
+      "significant_vs_e": false
+    },
+    "Telugu": {
+      "e4_5seed_mean": 0.7608,
+      "d_3seed_mean": 0.7954,
+      "e_3seed_mean": 0.7739,
+      "diff_vs_d": -0.0347,
+      "ci95_vs_d": [
+        -0.0746,
+        0.0021
+      ],
+      "significant_vs_d": false,
+      "diff_vs_e": -0.0132,
+      "ci95_vs_e": [
+        -0.0358,
+        0.0159
+      ],
+      "significant_vs_e": false
+    }
+  }
+}

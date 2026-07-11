@@ -1,0 +1,90 @@
+{
+  "alpha": 0.05,
+  "n_grid": [
+    62,
+    125,
+    250,
+    500,
+    800
+  ],
+  "mbert": [
+    "models/main_s42/joint_mbert/test_predictions_shared_frde.jsonl",
+    "models/main_s123/joint_mbert/test_predictions_shared_frde.jsonl",
+    "models/main_s7/joint_mbert/test_predictions_shared_frde.jsonl"
+  ],
+  "gpt": "models/gpt_single_stage_fr_de/test_predictions.jsonl",
+  "n_outer": 1000,
+  "n_inner": 10000,
+  "results": {
+    "French": {
+      "N": 800,
+      "curve": [
+        {
+          "n": 62,
+          "sig_rate": 0.334,
+          "mean_diff": 0.1093,
+          "note": "1000 subsamples"
+        },
+        {
+          "n": 125,
+          "sig_rate": 0.638,
+          "mean_diff": 0.1147,
+          "note": "1000 subsamples"
+        },
+        {
+          "n": 250,
+          "sig_rate": 0.922,
+          "mean_diff": 0.1113,
+          "note": "1000 subsamples"
+        },
+        {
+          "n": 500,
+          "sig_rate": 1.0,
+          "mean_diff": 0.1125,
+          "note": "1000 subsamples"
+        },
+        {
+          "n": 800,
+          "sig_rate": 1.0,
+          "mean_diff": 0.1124,
+          "note": "full set (single sample)"
+        }
+      ]
+    },
+    "German": {
+      "N": 800,
+      "curve": [
+        {
+          "n": 62,
+          "sig_rate": 0.216,
+          "mean_diff": 0.0956,
+          "note": "1000 subsamples"
+        },
+        {
+          "n": 125,
+          "sig_rate": 0.385,
+          "mean_diff": 0.0908,
+          "note": "1000 subsamples"
+        },
+        {
+          "n": 250,
+          "sig_rate": 0.714,
+          "mean_diff": 0.0926,
+          "note": "1000 subsamples"
+        },
+        {
+          "n": 500,
+          "sig_rate": 0.993,
+          "mean_diff": 0.092,
+          "note": "1000 subsamples"
+        },
+        {
+          "n": 800,
+          "sig_rate": 1.0,
+          "mean_diff": 0.0916,
+          "note": "full set (single sample)"
+        }
+      ]
+    }
+  }
+}

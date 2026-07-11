@@ -1,0 +1,35 @@
+{
+  "fix": "N2b_seed_majority_holm_bh",
+  "alpha": 0.05,
+  "n_bootstrap": 10000,
+  "family_size": 1,
+  "mbert_preds": [
+    "/Users/shishirmaddineni/Desktop/Idiomator_Research/IdiomBERT/experiments/models/en_es_hi_te/joint_mbert/test_predictions.jsonl",
+    "/Users/shishirmaddineni/Desktop/Idiomator_Research/IdiomBERT/experiments/models/main_s123/joint_mbert/test_predictions.jsonl",
+    "/Users/shishirmaddineni/Desktop/Idiomator_Research/IdiomBERT/experiments/models/main_s7/joint_mbert/test_predictions.jsonl"
+  ],
+  "gpt_preds": "/Users/shishirmaddineni/Desktop/Idiomator_Research/IdiomBERT/experiments/models/gpt_single_stage/test_predictions.jsonl",
+  "rows": [
+    {
+      "lang": "Indonesian",
+      "n": 325,
+      "mbert_majority_f1": 0.7565,
+      "gpt_f1": 0.6373,
+      "seed_unanimous_rate": 0.8954,
+      "diff": 0.1192,
+      "ci": [
+        0.0588,
+        0.1817
+      ],
+      "p_raw": 0.0,
+      "p_holm": 0.0,
+      "p_bh": 0.0,
+      "sig_raw": true,
+      "sig_holm": true,
+      "sig_bh": true
+    }
+  ],
+  "n_sig_holm": 1,
+  "n_sig_bh": 1,
+  "verdict": "3-seed-majority mBERT outperforms GPT-4o in all 1 languages, significant after Holm-Bonferroni (all adjusted p < 0.05)."
+}

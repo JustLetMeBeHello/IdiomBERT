@@ -1,0 +1,32 @@
+{
+  "fix": "N1_tost_equivalence",
+  "mode": "strip",
+  "reference": "zero",
+  "margin": 0.02,
+  "alpha": 0.05,
+  "n_bootstrap": 10000,
+  "seeds": [
+    42,
+    123,
+    7
+  ],
+  "seeds_found": {
+    "rembert": 3,
+    "xlmr": 3,
+    "mbert": 3,
+    "muril": 3
+  },
+  "sp_gap": 0.0059,
+  "wp_gap": null,
+  "difference": 0.0059,
+  "ci_pct": 90,
+  "ci": [
+    -0.0058,
+    0.0174
+  ],
+  "p_lower": 0.0002,
+  "p_upper": 0.0202,
+  "p_tost": 0.0202,
+  "equivalent": true,
+  "paper_sentence": "A two one-sided tests (TOST) procedure with an equivalence margin of ±0.020 confirms the SentencePiece strip-normalised QA–BIO gap (+0.006) is statistically equivalent to the zero (no effect) (difference +0.006, 90% CI [-0.006, +0.017], TOST p = 0.020)."
+}

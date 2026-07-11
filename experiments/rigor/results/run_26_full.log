@@ -1,0 +1,21 @@
+mBERT source: single-seed (test_predictions_shared_frde.jsonl)  |  GPT: test_predictions.jsonl
+B_outer=1000  B_inner=10000  grid=[62, 125, 250, 500, 800]
+
+=== French  (N=800) ===
+      n   mean diff    P(sig)   note
+     62     +0.1122     0.353   1000 subsamples
+    125     +0.1172     0.672   1000 subsamples
+    250     +0.1144     0.938   1000 subsamples
+    500     +0.1147     1.000   1000 subsamples
+    800     +0.1149     1.000   full set (single sample)
+
+=== German  (N=800) ===
+      n   mean diff    P(sig)   note
+     62     +0.0852     0.176   1000 subsamples
+    125     +0.0804     0.296   1000 subsamples
+    250     +0.0824     0.558   1000 subsamples
+    500     +0.0821     0.954   1000 subsamples
+    800     +0.0816     1.000   full set (single sample)
+
+JSON -> /Users/shishirmaddineni/Desktop/Idiomator_Research/IdiomBERT/experiments/experiments/rigor/results/run_26_frde_downsample_power.json
+self-check OK: full-n FR/DE gap reproduces (>0.03).
